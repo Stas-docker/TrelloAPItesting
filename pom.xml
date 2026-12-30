@@ -18,5 +18,6 @@
     <modules>
         <module>rest-assured-tests</module>
         <module>apache-http-tests</module>
+        <module>retrofit-tests</module>
     </modules>
 </project>
